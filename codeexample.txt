@@ -1,0 +1,60 @@
+Correct Code Examples
+These should compile successfully and produce a final simulated output.
+
+Correct Code #1: Basic Math
+This code tests variable declaration, assignment, and basic arithmetic.
+
+Code snippet
+
+// Correct Code #1
+AMint a;
+AMint b;
+a = 20;
+b = a * 2 + 5; // Should result in 45
+Correct Code #2: if-otherwise Logic
+This code tests a conditional statement. The otherwise (else) block should be executed.
+
+Code snippet
+
+// Correct Code #2
+AMint condition;
+AMint result;
+condition = 0; 
+
+startIf (condition) {
+   result = 100;
+} otherwise {
+   result = 200;
+}
+
+
+Code Examples with Errors
+These are designed to fail during compilation and should produce clear error messages.
+
+Error Code #1: Semantic Error (Undeclared Variable)
+This code tries to use the variable y before it has been declared. The Semantic Analyzer should catch this.
+
+Code snippet
+
+// Error Code #1: Use before declare
+AMint x;
+x = y + 10; 
+
+Error Code #2: Syntax Error (Missing Parenthesis)
+This code is missing the closing parenthesis ) in the if statement. The Syntax Analyzer (Parser) should catch this.
+
+Code snippet
+
+// Error Code #2: Missing token
+AMint value;
+value = 5;
+
+startIf (value > 0 { '
+    value = 1;
+}
+
+
+
+// Lexical Error
+AMint price;
+price = 50$;
