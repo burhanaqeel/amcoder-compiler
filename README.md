@@ -2,8 +2,6 @@
 
 A compiler for AMCoder, a small teaching language, written in plain Python with no dependencies. It runs every classic compiler phase, from lexing to target code generation, and then executes the result on a simulated register machine. Each phase prints its output, so you can follow a program through the whole pipeline.
 
-[Quick start](#quick-start) · [Language](#the-amcoder-language) · [Pipeline](#pipeline) · [MIT license](LICENSE)
-
 ## Quick start
 
 You need Python 3.7 or later.
@@ -65,3 +63,7 @@ Final variable states:
 | Simulation | `main.py` | Runs the generated code and prints the final variable values |
 
 Each phase reports its own errors (unknown symbols, invalid structure, type mismatches) and stops the pipeline at the first failing phase.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
